@@ -1,0 +1,31 @@
+@font-face {
+    font-family: Bienvenido;
+    src: url(./assets/Outfit-VariableFont_wght.ttf);
+}
+
+#contenido{
+    width: 75vw;
+    height: 50vh;
+    padding-top: 6%;
+}
+
+#valor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3%;
+    font-family: Bienvenido;
+}
+
+#botones{
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6%;
+}
+
+.boton{
+    height: 100%;
+    font-family: Bienvenido;
+}
